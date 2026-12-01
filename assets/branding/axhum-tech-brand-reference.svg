@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Axhum Tech — guía visual de marca</title>
+<desc id="desc">Referencia de colores, tipografía, contraste y enlaces a logos oficiales.</desc>
+<rect width="1600" height="1000" fill="#F4F7FA"/>
+<rect width="1600" height="270" fill="#0F172A"/>
+<text x="96" y="82" fill="#18C4B8" font-family="Montserrat, sans-serif" font-size="22" font-weight="700" letter-spacing="2">SISTEMA VISUAL · REFERENCIA VIGENTE</text>
+<text x="96" y="172" fill="#F4F7FA" font-family="Montserrat, sans-serif" font-size="66" font-weight="700">AXHUM</text>
+<text x="327" y="172" fill="#18C4B8" font-family="Montserrat, sans-serif" font-size="66" font-weight="700">TECH</text>
+<text x="99" y="222" fill="#94A3B8" font-family="Montserrat, sans-serif" font-size="23" font-weight="500">Software a medida · Soluciones digitales para negocios</text>
+<text x="96" y="340" fill="#0F172A" font-family="Montserrat, sans-serif" font-size="28" font-weight="700">Paleta principal</text>
+<g font-family="Montserrat, sans-serif" font-size="18" font-weight="600">
+<rect x="96" y="380" width="220" height="150" rx="20" fill="#0F172A"/><text x="96" y="566" fill="#0F172A">Azul tinta · #0F172A</text>
+<rect x="344" y="380" width="220" height="150" rx="20" fill="#18C4B8"/><text x="344" y="566" fill="#0F172A">Turquesa · #18C4B8</text>
+<rect x="592" y="380" width="220" height="150" rx="20" fill="#08766F"/><text x="592" y="566" fill="#0F172A">Verde petróleo · #08766F</text>
+<rect x="840" y="380" width="220" height="150" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="840" y="566" fill="#0F172A">Blanco · #FFFFFF</text>
+<rect x="1088" y="380" width="220" height="150" rx="20" fill="#F4F7FA" stroke="#CBD5E1" stroke-width="2"/><text x="1088" y="566" fill="#0F172A">Gris suave · #F4F7FA</text>
+</g>
+<rect x="96" y="626" width="1408" height="2" fill="#E2E8F0"/>
+<text x="96" y="696" fill="#0F172A" font-family="Montserrat, sans-serif" font-size="28" font-weight="700">Tipografía</text>
+<text x="96" y="770" fill="#0F172A" font-family="Montserrat, sans-serif" font-size="52" font-weight="700">Montserrat</text>
+<text x="97" y="813" fill="#5B6B80" font-family="Montserrat, sans-serif" font-size="20" font-weight="500">Pesos de referencia: 400–800 · títulos firmes · textos de lectura clara</text>
+<rect x="1000" y="664" width="504" height="228" rx="24" fill="#0F172A"/>
+<text x="1040" y="718" fill="#18C4B8" font-family="Montserrat, sans-serif" font-size="18" font-weight="700">MODO OSCURO</text>
+<text x="1040" y="772" fill="#F1F5F9" font-family="Montserrat, sans-serif" font-size="24" font-weight="700">Texto claro, fondo tinta</text>
+<text x="1040" y="813" fill="#94A3B8" font-family="Montserrat, sans-serif" font-size="17" font-weight="500">Superficie #152036 · borde #263449</text>
+<text x="96" y="944" fill="#5B6B80" font-family="Montserrat, sans-serif" font-size="16" font-weight="500">Para los logos oficiales, usar los SVG de assets/branding/logos y elegir la variante según el fondo.</text>
+</svg>
+

@@ -1,31 +1,18 @@
-# Branding oficial de Axhum Tech
+# Axi · referencia para animación 2D
 
-Esta carpeta contiene las fuentes visuales aprobadas de Axhum Tech. Desde el 2026-11-12 la marca
-es la A turquesa con estela (los SVG de `logos/` son los maestros; el logo circular anterior
-quedo respaldado localmente en `_legacy/branding-circular-2026-11-12/`).
+![Lámina de referencia de Axi](./axi-reference-sheet.png)
 
-## Estructura
+`axi-original.png` conserva la referencia gráfica base del personaje. La lámina agrega ejemplos de vistas y poses para orientar el trabajo; no reemplaza el diseño maestro ni constituye un rig.
 
-- `logos/`: logos e isotipos SVG oficiales.
-- `source/`: logo maestro raster recibido y aprobado por el fundador.
-- `social/`: piezas maestras para compartir la web.
-- `previews/`: renders PNG para revision visual; no son archivos maestros.
+## Rasgos que deben mantenerse
 
-## Reglas
+- Cabeza circular menta claro con contorno turquesa grueso.
+- Antena corta centrada, terminada en una esfera turquesa.
+- Dos ojos azul tinta y una sonrisa curva verde petróleo; sin nariz.
+- Torso turquesa con esquinas redondeadas, contorno verde petróleo y la A geométrica blanca centrada.
+- Brazos sencillos turquesa con manos redondas blancas; piernas cortas blancas.
+- Colores: `#18C4B8`, `#D9F8F4`, `#08766F`, `#0F172A`, `#F4F7FA`.
 
-- Usar nombres `on-light` y `on-dark` segun el fondo real.
-- No editar un SVG oficial sin respaldar la version anterior en `_legacy/`.
-- El isotipo es una A turquesa #18C4B8 con vertice redondeado, cruzada por una estela azul marino #0F172A
-  (blanca sobre fondos oscuros); la pata derecha termina en un corte tipo rayo.
-- Wordmark en Montserrat Bold (AXHUM azul marino o blanco, TECH turquesa) y SOLUCIONES DIGITALES en
-  Montserrat SemiBold espaciada al mismo ancho. El texto va convertido a trazos.
-- `social/instagram/axhum-perfil-*.{svg,png}`: fotos de perfil 1080x1080 (azul marino con degradado,
-  blanco, turquesa y transparente), con el isotipo dentro del circulo de recorte. Se generan con
-  `generador/gen.py`.
-- `social/instagram/destacadas/`: portadas de destacadas (Gestion, Referencias, Paginas Web),
-  1080x1080 con icono turquesa sobre azul marino; se generan con `generador/destacadas.py`.
-- `social/instagram/presentacion/`: carrusel 4:5 (1080x1350) de presentacion de la marca, publicado
-  el 2026-11-12; se genera con `generador/post_presentacion.py` (reusa `gen.py` e `iso.py`).
-- `source/axhum-tech-logo-master.png` es el raster del logo anterior; no usarlo en piezas nuevas.
-- Las derivaciones raster se generan desde los SVG.
-- Los placeholders anteriores viven en `_legacy/branding-v1-placeholder-20260802/`.
+## Preparación de video
+
+Para movimientos controlados, reconstruir Axi en vector por capas (antena, cabeza, ojos, boca, torso, A, brazos, manos y piernas). Mantener proporciones y paleta constantes; variar pose y expresión con moderación. No añadir accesorios ni complejidad mecánica. Las vistas laterales y traseras de la lámina son guía estilística y pueden requerir validación contra el personaje base antes de usarse como modelo final.
